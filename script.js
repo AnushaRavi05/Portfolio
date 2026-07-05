@@ -23,6 +23,23 @@ window.addEventListener("load", () => {
     }, 2500); // loader duration
 
 });
+
+// ================================
+// CERTIFICATE CLICK HANDLER
+// ================================
+document.addEventListener("DOMContentLoaded", () => {
+    const certificateCards = document.querySelectorAll(".certificate-card");
+    
+    certificateCards.forEach(card => {
+        card.addEventListener("click", () => {
+            const pdfPath = card.getAttribute("data-pdf");
+            if (pdfPath) {
+                window.open(pdfPath, "_blank");
+            }
+        });
+    });
+});
+
 // 
 // =
 // ================================
